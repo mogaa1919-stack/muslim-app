@@ -1,0 +1,62 @@
+body{
+    background-color: black;
+    animation: test 3s infinite;
+}
+
+
+@keyframes test{
+    0%{background-color: black;}
+    50%{background-color: green;}
+    100%{background-color: white;}
+}
+
+h1{
+    color: silver;
+    text-align: center;
+}
+
+p{
+    color: lime;
+    text-align: center;
+    
+}
+button{
+    
+    display: block;
+    margin: auto;
+}
+button:hover{
+    cursor: pointer;
+    transform: translatex(20px);
+    transition: 2s;
+    background-color: aquamarine;
+}
+
+
+button:active{
+    cursor: pointer;
+    transform: translatex(20px);
+    transition: 2s;
+    background-color: aquamarine;
+}
+
+i{
+    cursor: pointer;
+}
+
+.hash:hover{
+    color: green
+}
+
+.hash:active{
+    color: green
+}
+
+.alarm:hover{
+    color: lightskyblue;
+}
+
+.alarm:active{
+    color: lightskyblue;
+}
+

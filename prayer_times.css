@@ -1,0 +1,17 @@
+button{
+    cursor: pointer;
+    display: block;
+    margin: auto;
+}
+
+button:hover{
+    transform: translateY(20px);
+    transition: 2s;
+    background-color: green;
+}
+
+button:active{
+    transform: translateY(20px);
+    transition: 2s;
+    background-color: green;
+}
